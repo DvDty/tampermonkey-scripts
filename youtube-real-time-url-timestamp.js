@@ -3,7 +3,7 @@
 // @version      1.0
 // @description  Updates the URL with the current timestamp of the video in real time.
 // @author       DvDty
-// @match        https://www.youtube.com/watch?v=*
+// @match        https://www.youtube.com/watch*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=youtube.com
 // @grant        none
 // ==/UserScript==
